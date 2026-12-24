@@ -33,7 +33,7 @@ Defaults: 2× Fed rate, 5% floor. Both adjustable in Admin → Settings.
 ## Tech Stack
 
 - [Next.js 14](https://nextjs.org) (App Router)
-- [Vercel Postgres / Neon](https://neon.tech)
+- [Neon Postgres](https://neon.tech) (via `POSTGRES_URL`)
 - [Tailwind CSS](https://tailwindcss.com)
 - [Recharts](https://recharts.org)
 - [FRED API](https://fred.stlouisfed.org) for live Fed rate
